@@ -24,14 +24,21 @@ Debuggingthis is an online learning platform that allows students to enroll in c
 
 ## 6. Search courses (2 days) 
 * view all courses 
-* use a search bar to search by key words
+* use a search bar to search by keywords
 * search keywords across descriptions, keywords, title 
 
-## 7. 
-
-## 6. Coach dashboard 
-* logged in coaches can create courses 
+## 7. View course and lessons (3 days)
+* course about page 
+* Navigate across lessons 
+* Keep track of lessons started/ completed 
+* Courses can have: 
+- videos (AWS hosting) 
+- quizzes 
+- text 
 
 ## Additional Features 
 * sign up for coach
-* coach dashboard where they can create courses   
+* dashboard for coach 
+* coach can create courses
+* coach can create and assign tasks for students 
+* students can chat with coaches
