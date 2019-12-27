@@ -1,4 +1,4 @@
-Debuggingthis is an online learning platform that allows students to enroll in courses to learn data structures and algorithms. 
+Debuggingthis is an online learning platform that allows students to enroll in courses to learn how to prepare for engineering interviews. 
 
 ## 1. Hosting on Heroku 
 
