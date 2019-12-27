@@ -33,7 +33,6 @@ Debuggingthis is an online learning platform that allows students to enroll in c
 * Keep track of lessons started/ completed 
 * Courses can have: 
 - videos (AWS hosting) 
-- quizzes 
 - text 
 
 ## Additional Features 
@@ -42,3 +41,4 @@ Debuggingthis is an online learning platform that allows students to enroll in c
 * coach can create courses
 * coach can create and assign tasks for students 
 * students can chat with coaches
+* quizzes in lessons 
