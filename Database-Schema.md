@@ -77,7 +77,7 @@ index on:
 index on: 
 * topic
 
-### ```tags-join``` 
+### ```tags_join``` 
 | column name     | data type | details                                    |  
 |-----------------|-----------|--------------------------------------------|
 | id              | integer   | not null, primary key                      | 
