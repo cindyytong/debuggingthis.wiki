@@ -1,0 +1,37 @@
+Debuggingthis is an online learning platform that allows students to enroll in courses to learn data structures and algorithms. 
+
+## 1. Hosting on Heroku 
+
+## 2. Landing page (1/2 day)
+* landing page with nav bar and footer
+* link to privacy and terms page 
+
+## 3. Student & coach authentication (1 day)
+* students can sign up, sign in and sign out  
+* students can request their password if they forgot 
+* coaches can sign in 
+* demo user account for students and coaches 
+
+## 4. Student dashboard (2 day)
+* view usage stats 
+* view their active courses and resume course 
+* browse courses  
+
+## 5. Student profile (1 day)
+* update their profile info 
+* upload their profile picture (hosting on AWS) 
+* delete their account 
+
+## 6. Search courses (2 days) 
+* view all courses 
+* use a search bar to search by key words
+* search keywords across descriptions, keywords, title 
+
+## 7. 
+
+## 6. Coach dashboard 
+* logged in coaches can create courses 
+
+## Additional Features 
+* sign up for coach
+* coach dashboard where they can create courses   
