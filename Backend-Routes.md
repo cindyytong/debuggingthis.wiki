@@ -34,5 +34,8 @@
 ## `Tags_joins`
 * `POST /api/tags/:id/tags_joins` - Creates a tag for a course
 * `GET /api/tags/:id/tags_joins` - Creates a tag for a course
-* `DELETE /api/lessons` - Remove a lesson
-* `PATCH /api/lessons/:id/` - Edit a lesson 
+* `DELETE /api/tags/:id/tags_joins` - Removes a tag for a course 
+
+## `Completed_lesson`
+* `POST /api/users/:id/completed_lessons` - Creates a completed lesson for a student
+* `GET /api/users/:id/completed_lessons` - Returns completed lessons for a student 
