@@ -36,6 +36,7 @@ Debuggingthis is an online learning platform that allows students to enroll in c
 - text 
 
 ## Additional Features 
+* code editor for lessons
 * sign up for coach
 * dashboard for coach 
 * coach can create courses
