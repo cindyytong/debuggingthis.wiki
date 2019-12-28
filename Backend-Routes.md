@@ -2,7 +2,7 @@
 
 ## `Users`
 * `POST /api/users` - Sign up 
-* `GET /api/users/:id` - Get a specific user's information on courses completed
+* `GET /api/users/:id` - Get a specific user's information on courses completed (Make singular resource)
 * `DELETE /api/users` - Delete a user and its profile 
 * `PATCH /api/users/:id` - Update user account information 
 
