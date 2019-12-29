@@ -40,10 +40,10 @@ index on:
 | id              | integer   | not null, primary key                      | 
 | title           | string    | not null, indexed, unique                  |
 | description           | text    | not null, limit: 500                 |
-| img_url           | string    | not null, default image                |
-| duration      | integer  | not null, in minutes                                    |
-| created_at      | datetime  | not null                                   |  
-| updated_at      | datetime  | not null                                   |  
+| img_url           | string    | default image                |
+| duration      | integer  | in minutes                                    |
+| created_at      | datetime  |                                    |  
+| updated_at      | datetime  |                                   |  
 
 index on: 
 * title
@@ -54,8 +54,8 @@ index on:
 | id              | integer   | not null, primary key                      | 
 | title          | string    | not null, indexed, unique                  |
 | course_id      | integer  | not null, foreign key                                    |
-| duration      | integer  | not null, in minutes                                    |
-| text_content      | text  |                                     |
+| duration      | integer  | in minutes                                    |
+| lesson_content      | text  |                                     |
 | video_url      | string  | should contain either text or video                                     |
 | created_at      | datetime  | not null                                   |  
 | updated_at      | datetime  | not null                                   |  
@@ -75,7 +75,7 @@ index on:
 index on: 
 * topic
 
-### ```tags_join``` 
+### ```tag_courses (Joins)``` 
 | column name     | data type | details                                    |  
 |-----------------|-----------|--------------------------------------------|
 | id              | integer   | not null, primary key                      | 
@@ -85,6 +85,7 @@ index on:
 index on: 
 * course_id
 * tag_id 
+* course_id & tag_id
 
 ### ```completed_lesson``` 
 | column name     | data type | details                                    |  
@@ -96,6 +97,7 @@ index on:
 | updated_at      | datetime  | not null                                   | 
 
 index on: 
-* course_id
-* tag_id 
+* lesson_id
+* user_id
+* lesson_id & user_id
 
