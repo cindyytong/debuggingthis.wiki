@@ -33,8 +33,6 @@ index on:
 
 index on:
 * user_id
-* linkedin_url
-* github_url 
 
 ### ```courses``` 
 | column name     | data type | details                                    |  
