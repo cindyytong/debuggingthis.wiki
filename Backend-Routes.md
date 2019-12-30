@@ -37,10 +37,12 @@
 * `DELETE /api/tags_courses/:id` - Removes a tag for a course 
 
 ## `User_courses`
-* `POST /api/users/:id/completed_lessons` - Creates a completed lesson for a student
-* `GET /api/users/:id/completed_lessons` - Returns completed lessons for a student 
-
+* `POST /api/users/:userid/user_courses` - Student starts a course 
+* `GET /api/users/:userid/user_courses` - Returns all courses a user has started 
+* `PATCH /api/users/:userid/user_courses/:id` - User completes a course 
 
 ## `User_lessons`
-* `POST /api/users/:id/completed_lessons` - Creates a completed lesson for a student
-* `GET /api/users/:id/completed_lessons` - Returns completed lessons for a student 
+* `POST /api/users/:userid/user_lessons` - Student starts a lesson
+* `GET /api/users/:userid/user_lessons` - Returns all lessons a user has started 
+* `PATCH /api/users/:userid/user_lessons/:id` - User completes a lesson
+ 
