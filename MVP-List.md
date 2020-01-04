@@ -6,40 +6,38 @@ Debuggingthis is an online learning platform that allows students to enroll in c
 * landing page with nav bar and footer
 * link to privacy and terms page 
 
-## 3. Student & coach authentication (1 day)
+## 3. Student authentication (1 day)
 * students can sign up, sign in and sign out  
-* students can request their password if they forgot 
-* coaches can sign in 
-* demo user account for students and coaches 
+* students can request their password if they forgot  
+* demo user account for student 
 
-## 4. Student dashboard (2 day)
-* view usage stats 
-* view their active courses and resume course 
-* browse courses  
-
-## 5. Student profile (1 day)
+## 4. Student profile (1 day)
 * update their profile info 
 * upload their profile picture (hosting on AWS) 
 * delete their account 
 
-## 6. Search courses (2 days) 
+## 5. Course and lessons (3 days)
+* course about page 
+* Lesson template for: 
+- videos (AWS hosting) 
+- text 
+
+## 6. Student dashboard (2 day)
+* view usage stats 
+* view their active courses and resume course 
+- users can start course and complete courses and lessons
+* browse courses  
+
+## 7. Search courses (1 day) 
 * view all courses 
 * use a search bar to search by keywords
 * search keywords across descriptions, keywords, title 
 
-## 7. View course and lessons (3 days)
-* course about page 
-* Navigate across lessons 
-* Keep track of lessons started/ completed 
-* Courses can have: 
-- videos (AWS hosting) 
-- text 
-
 ## Additional Features 
 * code editor for lessons
+* quizzes on lessons 
 * sign up for coach
 * dashboard for coach 
 * coach can create courses
 * coach can create and assign tasks for students 
 * students can chat with coaches
-* quizzes in lessons 
