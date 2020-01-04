@@ -6,7 +6,6 @@
 * `PATCH /api/user` - Update user account information 
 
 ## `Profiles`
-* `POST /api/profile` - Sign up new user creates a profile 
 * `GET /api/profile` - Get a specific user's profile (custom route)
 * `PATCH /api/profile` - Update user profile information (custom route)
 
