@@ -1,14 +1,14 @@
 # Backend Routes 
 
 ## `Users`
-* `POST /api/users` - Sign up 
-* `GET /api/users/:id` - Get a specific user's information (Make singular resource)
-* `PATCH /api/users/:id` - Update user account information 
+* `POST /api/signup` - Sign up  (custom route)
+* `GET /api/user` - Get a specific user's information (custom route)
+* `PATCH /api/user` - Update user account information 
 
 ## `Profiles`
-* `POST /api/profiles` - Sign up new user creates a profile 
-* `GET /api/profiles/:id` - Get a specific user's profile
-* `PATCH /api/profiles/:id` - Update user profile information 
+* `POST /api/profile` - Sign up new user creates a profile 
+* `GET /api/profile` - Get a specific user's profile (custom route)
+* `PATCH /api/profile` - Update user profile information (custom route)
 
 ## `Courses`
 * `POST /api/courses` - Creates a course 
